@@ -1,12 +1,171 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio journalistique</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Romain Ziegler — Journaliste</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap">
+
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="haut">
+
+    <header class="site-header">
+        <div class="header-container">
+
+            <a href="index.html" class="brand">
+                <span class="logo">RZ.</span>
+                <div class="brand-text">
+                    <span class="name">Romain Ziegler</span>
+                    <span class="profession">Journaliste</span>
+                </div>
+            </a>
+
+            <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navigation-principale" hidden>
+                <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+            </button>
+            <nav class="navigation" id="navigation-principale" aria-label="Navigation principale">
+                <a href="index.html" class="active">Accueil</a>
+                <a href="articles.html">Articles</a>
+                <a href="multimedia.html">Multimédia</a>
+                <a href="a-propos.html">À propos</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+    
+<main>
+
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Bienvenue sur mon <em>portfolio.</em></h1>
+        <p>
+            Une sélection de mes productions journalistiques
+            pour découvrir mon travail à travers différents
+            sujets et formats.
+        </p>
+    </div>
+</section>
+
+
+
+<section class="featured" id="travaux">
+
+    <div class="section-header">
+        <h2>Sélection de travaux</h2>
+
+        
+    </div>
+
+    <div class="articles-grid">
+
+        
+    <article class="article-card">
+        <a href="multimedia.html#gilets-jaunes">
+            <img src="assets/images/videos/gilets-jaunes.jpg"
+                alt="Manifestation des Gilets jaunes à Paris"
+                loading="lazy">
+
+            <span class="category">Reportage vidéo</span>
+
+            <h3>Gilets jaunes : au lendemain du 1er mai 2023</h3>
+
+            <span class="article-link">Voir le reportage →</span>
+        </a>
+    </article>
+
+
+        <article class="article-card">
+            <a href="articles/eduquer-les-eleves-autistes.html">
+                <img src="assets/images/autistes/autisme-1.jpg"
+                     alt="Salle de classe"
+                     loading="lazy">
+
+                <span class="category">Éducation</span>
+
+                <h3>Éduquer les élèves autistes en France</h3>
+
+                <span class="article-link">Lire l'article →</span>
+            </a>
+        </article>
+
+        <article class="article-card">
+            <a href="multimedia.html#bonifacio">
+                <img src="assets/images/article-3.jpg"
+                     alt="Falaises de Bonifacio"
+                     loading="lazy">
+
+                <span class="category">Podcast</span>
+
+                <h3>Bonifacio : le joyau corse</h3>
+
+                <span class="article-link">Écouter →</span>
+            </a>
+        </article>
+
+    </div>
+
+    <div class="featured-links">
+
+    <a href="articles.html" class="cta">
+        Autres articles <span>→</span>
+    </a>
+
+    <a href="multimedia.html" class="cta">
+        Autres productions multimédias <span>→</span>
+    </a>
+
+</div>
+
+</section>
+
+
+</main>
+
+
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo">RZ.</a>
+                <h3>Romain Ziegler</h3>
+                <p>Journaliste</p>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Travaillons ensemble.</h3>
+
+                <a href="contact.html">
+                    Me contacter <span>↗</span>
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 Romain Ziegler</p>
+
+            <a href="#haut">
+                Retour en haut <span>↑</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+    <script src="script.js"></script>
+    <script src="menu.js" defer></script>
 </body>
 </html>

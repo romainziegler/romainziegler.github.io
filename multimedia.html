@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Podcasts et reportage vidéo de Romain Ziegler.">
+    <title>Multimédia — Romain Ziegler</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="multimedia.css">
+</head>
+<body id="haut">
+    <header class="site-header">
+        <div class="header-container">
+
+            <a href="index.html" class="brand">
+                <span class="logo">RZ.</span>
+                <div class="brand-text">
+                    <span class="name">Romain Ziegler</span>
+                    <span class="profession">Journaliste</span>
+                </div>
+            </a>
+
+            <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navigation-principale" hidden>
+                <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+            </button>
+            <nav class="navigation" id="navigation-principale" aria-label="Navigation principale">
+                <a href="index.html">Accueil</a>
+                <a href="articles.html">Articles</a>
+                <a href="multimedia.html" class="active" aria-current="page">Multimédia</a>
+                <a href="a-propos.html">À propos</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="multimedia-page">
+        <header class="multimedia-intro">
+            <span class="hero-label">Portfolio</span>
+            <h1>Multimédia</h1>
+            <p>Mes productions audio et mes reportages vidéo.</p>
+        </header>
+        <section class="media-section" aria-labelledby="podcasts">
+            <div class="section-header"><h2 id="podcasts">Podcasts</h2></div>
+            <div class="podcasts-grid">
+            <article class="podcast-card" id="addis-abeba">
+                <img class="podcast-image" src="assets/images/podcasts/addis-abeba.jpg" alt="" loading="lazy">
+                <div class="podcast-content">
+                    <p class="category">Podcast · 3 min 36 s</p>
+                    <h3 id="titre-addis-abeba">Addis-Abeba : le Wakanda existerait-il bel et bien ?</h3>
+                    <audio controls preload="none" aria-labelledby="titre-addis-abeba">
+                        <source src="assets/audio/addis-abeba.mp3" type="audio/mpeg">
+                        Votre navigateur ne prend pas en charge l’audio. <a href="assets/audio/addis-abeba.mp3">Télécharger le podcast</a>.
+                    </audio>
+                    <details class="podcast-details">
+                        <summary>À propos de cet épisode</summary>
+                        <p>Le pays fictif imaginé dans les bandes dessinées Marvel, puis porté à l’écran dans Black Panther, représente une nation africaine cachée et rompt avec les stéréotypes de ruralité souvent associés au continent. Ce lieu utopique, où les ressources naturelles n’auraient pas été pillées par les colons, est au contraire exploité pour bâtir une cité futuriste dotée de technologies de pointe. On raconte qu’Addis-Abeba, capitale de l’Éthiopie, aurait inspiré Stan Lee, le célèbre cocréateur du Wakanda. Est-ce vrai ? En réalité, Stan Lee et Jack Kirby, les créateurs de Black Panther et du Wakanda, n’ont jamais mentionné Addis-Abeba comme source d’inspiration directe. Le Wakanda est une invention originale conçue pour représenter une Afrique florissante, technologiquement avancée et jamais colonisée. Cela dit, Addis-Abeba, en tant que capitale d’un pays qui a résisté à la colonisation, incarne l’indépendance africaine.</p>
+                    </details>
+                </div>
+            </article>
+            <article class="podcast-card" id="bonifacio">
+                <img class="podcast-image" src="assets/images/podcasts/bonifacio.jpg" alt="" loading="lazy">
+                <div class="podcast-content">
+                    <p class="category">Podcast · 2 min 43 s</p>
+                    <h3 id="titre-bonifacio">Bonifacio : le joyau corse</h3>
+                    <audio controls preload="none" aria-labelledby="titre-bonifacio">
+                        <source src="assets/audio/bonifacio.mp3" type="audio/mpeg">
+                        Votre navigateur ne prend pas en charge l’audio. <a href="assets/audio/bonifacio.mp3">Télécharger le podcast</a>.
+                    </audio>
+                    <details class="podcast-details">
+                        <summary>À propos de cet épisode</summary>
+                        <p>Située à l&#x27;extrême sud de la Corse, Bonifacio est une ville chargée d’histoire et de charme. Connue pour ses falaises de calcaire vertigineuses qui plongent dans des eaux turquoise, elle offre des panoramas spectaculaires. Avec son port pittoresque, sa citadelle médiévale et ses ruelles pleines de caractère, Bonifacio est une destination incontournable pour les amateurs de nature, de culture et de dépaysement. Un véritable joyau de la Corse qui ne laisse personne indifférent !</p>
+                    </details>
+                </div>
+            </article>
+            <article class="podcast-card" id="helsinki">
+                <img class="podcast-image" src="assets/images/podcasts/helsinki.jpg" alt="" loading="lazy">
+                <div class="podcast-content">
+                    <p class="category">Podcast · 2 min 11 s</p>
+                    <h3 id="titre-helsinki">Helsinki : la ville où l&#x27;on est le plus heureux</h3>
+                    <audio controls preload="none" aria-labelledby="titre-helsinki">
+                        <source src="assets/audio/helsinki.mp3" type="audio/mpeg">
+                        Votre navigateur ne prend pas en charge l’audio. <a href="assets/audio/helsinki.mp3">Télécharger le podcast</a>.
+                    </audio>
+                    <details class="podcast-details">
+                        <summary>À propos de cet épisode</summary>
+                        <p>Helsinki, la capitale de la Finlande, est une ville qui allie modernité et nature. Entourée de lacs et de forêts, dotée d’une architecture unique, Helsinki est également connue pour sa qualité de vie exceptionnelle et son atmosphère calme et accueillante, ce qui lui a valu le titre de ville la plus agréable du monde à plusieurs reprises.</p>
+                    </details>
+                </div>
+            </article>
+            </div>
+        </section>
+        
+<section class="media-section" aria-labelledby="video">
+
+    <div class="section-header">
+        <h2 id="video">Reportages vidéo</h2>
+    </div>
+
+    <div class="videos-grid">
+
+        <article class="video-card" id="gilets-jaunes">
+
+            <div class="video-frame">
+                <video controls preload="none" playsinline poster="assets/images/videos/gilets-jaunes.jpg">
+                    <source src="assets/videos/gilets-jaunes.mp4"
+                            type="video/mp4">
+                </video>
+            </div>
+
+            <p class="category">Reportage</p>
+            <h3>Gilets jaunes : au lendemain du 1er mai 2023</h3>
+
+        </article>
+
+        <article class="video-card" id="running">
+
+            <div class="video-frame">
+                <video controls preload="none" playsinline poster="assets/images/videos/folie-du-running.jpg">
+                    <source src="assets/videos/folie-du-running.mp4"
+                            type="video/mp4">
+                </video>
+            </div>
+
+            <p class="category">Sport</p>
+            <h3>Courir, mais pas que : le choix des clubs de running parisiens</h3>
+
+        </article>
+
+    </div>
+
+</section>
+
+    </main>
+
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo">RZ.</a>
+                <h3>Romain Ziegler</h3>
+                <p>Journaliste</p>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Travaillons ensemble.</h3>
+
+                <a href="contact.html">
+                    Me contacter <span>↗</span>
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 Romain Ziegler</p>
+
+            <a href="#haut">
+                Retour en haut <span>↑</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+    <script src="menu.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>

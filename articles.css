@@ -1,0 +1,50 @@
+/* Page de présentation des articles : styles spécifiques */
+.articles-page {
+    max-width: 1280px;
+    margin: auto;
+    padding: 60px 40px 80px;
+}
+
+.articles-intro { margin-bottom: 36px; }
+.articles-intro h1 {
+    font-family: var(--font-title);
+    font-size: clamp(36px, 4vw, 56px);
+    font-weight: 500;
+    line-height: 1.15;
+}
+.articles-intro p {
+    margin-top: 14px;
+    color: var(--gray);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Réutilisation des cartes de la page d'accueil */
+.articles-page .articles-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 44px 32px;
+}
+.articles-page .article-card img { aspect-ratio: 16 / 9; }
+.articles-page .article-card h2 {
+    font-family: var(--font-title);
+    font-size: 23px;
+    font-weight: 500;
+    line-height: 1.4;
+    margin: 10px 0 16px;
+    overflow-wrap: break-word;
+}
+.articles-page .article-card a { display: block; }
+.articles-page .article-card a:focus-visible {
+    outline: 2px solid var(--purple);
+    outline-offset: 4px;
+}
+
+/* Version téléphone : mêmes seuils que le reste du portfolio */
+@media (max-width: 600px) {
+    .articles-page { padding: 24px 16px 30px; }
+    .articles-intro { margin-bottom: 20px; }
+    .articles-intro h1 { font-size: 24px; }
+    .articles-intro p { font-size: 14px; line-height: 1.5; margin-top: 8px; }
+    .articles-page .articles-grid { grid-template-columns: 1fr; gap: 24px; }
+    .articles-page .article-card h2 { font-size: 17px; line-height: 1.28; margin: 6px 0 8px; }
+}

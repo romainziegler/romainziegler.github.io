@@ -1,0 +1,66 @@
+/* ==========================
+   PAGE CONTACT
+========================== */
+.contact-page {
+    max-width: 1280px;
+    margin: auto;
+    padding: 60px 40px 80px;
+}
+.contact-intro {
+    max-width: 760px;
+    margin-bottom: 48px;
+}
+.contact-intro h1 {
+    font-family: var(--font-title);
+    font-size: clamp(36px, 4vw, 56px);
+    font-weight: 500;
+    line-height: 1.15;
+}
+.contact-dot { color: var(--purple); }
+.contact-intro p {
+    margin-top: 20px;
+    font-size: 17px;
+    line-height: 1.7;
+    color: var(--gray);
+}
+.contact-details { max-width: 760px; }
+.contact-details .section-header { margin-bottom: 24px; }
+.contact-method {
+    display: grid;
+    grid-template-columns: minmax(0, 140px) minmax(0, 1fr);
+    align-items: baseline;
+    gap: 16px;
+    padding: 20px 0;
+    border-top: 1px solid var(--border);
+}
+.contact-method:last-child { border-bottom: 1px solid var(--border); }
+.contact-label {
+    color: var(--purple);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+.contact-method p, .contact-email {
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--gray);
+    overflow-wrap: anywhere;
+}
+.contact-email { justify-self: start; }
+.contact-email span { color: var(--purple); margin-left: 6px; }
+.contact-email:hover { color: var(--purple); text-decoration: underline; text-underline-offset: 4px; }
+.contact-email:focus-visible { outline: 2px solid var(--purple); outline-offset: 4px; }
+
+/* Téléphone */
+@media (max-width: 600px) {
+    .contact-page { padding: 24px 16px 30px; }
+    .contact-intro { margin-bottom: 28px; }
+    .contact-intro h1 { font-size: 24px; }
+    .contact-intro p { margin-top: 12px; font-size: 14px; line-height: 1.55; }
+    .contact-details .section-header { margin-bottom: 12px; }
+    .contact-method { grid-template-columns: 1fr; gap: 6px; padding: 12px 0; }
+    .contact-label { font-size: 10px; }
+    .contact-method p, .contact-email { font-size: 14px; line-height: 1.5; }
+    .contact-email { display: inline-flex; align-items: center; min-height: 44px; max-width: 100%; }
+}

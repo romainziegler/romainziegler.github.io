@@ -1,0 +1,94 @@
+/* Mise en page de la rubrique multimédia */
+.multimedia-page {
+    max-width: 1280px;
+    margin: auto;
+    padding: 60px 40px 80px;
+}
+.multimedia-intro { margin-bottom: 36px; }
+.multimedia-intro h1 {
+    font-family: var(--font-title);
+    font-size: clamp(36px, 4vw, 56px);
+    font-weight: 500;
+    line-height: 1.15;
+}
+.multimedia-intro p {
+    margin-top: 14px;
+    color: var(--gray);
+    font-size: 16px;
+    line-height: 1.6;
+}
+.media-section + .media-section { margin-top: 60px; }
+.podcasts-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+    align-items: start;
+}
+.podcast-card, .video-card { min-width: 0; scroll-margin-top: 16px; }
+.podcast-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: 6px;
+}
+.multimedia-page h3 {
+    font-family: var(--font-title);
+    font-size: 23px;
+    font-weight: 500;
+    line-height: 1.35;
+    margin: 10px 0 16px;
+    overflow-wrap: break-word;
+}
+.podcast-card audio { display: block; width: 100%; max-width: 100%; }
+.podcast-details { margin-top: 14px; font-size: 14px; color: var(--gray); line-height: 1.65; }
+.podcast-details summary { cursor: pointer; color: var(--purple); }
+.podcast-details p { margin-top: 10px; }
+.video-card { max-width: 850px; }
+.video-frame { aspect-ratio: 16 / 9; background: #191919; border-radius: 6px; overflow: hidden; }
+.media-link { font-size: 14px; color: var(--purple); text-decoration: underline; text-underline-offset: 3px; }
+.multimedia-page :focus-visible { outline: 2px solid var(--purple); outline-offset: 4px; }
+@media (max-width: 900px) {
+    .podcasts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+    .multimedia-page { padding: 24px 16px 30px; }
+    .multimedia-intro { margin-bottom: 20px; }
+    .multimedia-intro h1 { font-size: 24px; }
+    .multimedia-intro p { font-size: 14px; line-height: 1.5; margin-top: 8px; }
+    .podcasts-grid { grid-template-columns: 1fr; gap: 24px; }
+    .media-section + .media-section { margin-top: 30px; }
+    .multimedia-page h3 { font-size: 17px; line-height: 1.28; margin: 6px 0 10px; }
+    .podcast-details { font-size: 13px; line-height: 1.55; margin-top: 10px; }
+    .media-link { font-size: 13px; }
+}
+
+
+/* ==========================
+   GRILLE DES REPORTAGES VIDÉO
+========================== */
+
+.videos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+    align-items: start;
+}
+
+.video-frame video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Responsive téléphone */
+
+@media (max-width: 600px) {
+
+    .videos-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+}

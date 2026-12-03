@@ -1,0 +1,35 @@
+/* Mise en page commune aux articles */
+.article-page { max-width: 1040px; margin: auto; padding: 55px 40px 80px; }
+.article-intro, .article-body { max-width: 740px; margin-inline: auto; }
+.back-link { color: var(--purple); font-size: 14px; }
+.article-intro .category { margin-top: 35px; }
+.article-intro h1 { font-family: var(--font-title); font-size: clamp(38px, 5vw, 64px); font-weight: 600; line-height: 1.12; margin: 16px 0 24px; }
+.article-lead { font-size: 19px; line-height: 1.65; color: var(--gray); }
+.article-meta { font-size: 13px; color: var(--gray); margin: 24px 0 32px; }
+.article-page figure { margin: 30px 0; }
+.article-page figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.article-page figcaption { font-size: 12px; line-height: 1.6; color: var(--gray); margin-top: 10px; }
+.article-body { font-size: 17px; line-height: 1.85; }
+.article-body p { margin-bottom: 24px; }
+.article-body h2 { font-family: var(--font-title); font-size: clamp(25px, 3vw, 34px); font-weight: 600; line-height: 1.35; margin: 44px 0 22px; }
+.article-body a { color: var(--purple); text-decoration: underline; text-underline-offset: 3px; }
+.article-aside { border-left: 2px solid var(--purple); background: var(--lavender); padding: 24px; margin: 36px 0; }
+.article-aside h2 { margin-top: 0; }
+.article-aside p:last-child { margin-bottom: 0; }
+
+/* Responsive des articles */
+@media (max-width: 600px) {
+    .article-page { padding: 18px 16px 30px; }
+    .back-link { font-size: 13px; }
+    .article-intro .category { margin-top: 16px; }
+    .article-intro h1 { font-size: 24px; line-height: 1.15; margin: 10px 0 12px; }
+    .article-lead { font-size: 14px; line-height: 1.5; }
+    .article-meta { font-size: 11px; line-height: 1.5; margin: 12px 0 16px; }
+    .article-page figure { margin: 16px 0; }
+    .article-page figcaption { font-size: 11px; line-height: 1.4; margin-top: 6px; }
+    .article-body { font-size: 14px; line-height: 1.55; overflow-wrap: break-word; }
+    .article-body p { margin-bottom: 12px; }
+    .article-body h2 { font-size: 18px; line-height: 1.25; margin: 22px 0 12px; }
+    .article-aside { padding: 12px; margin: 18px 0; }
+    .article-aside h2 { margin-top: 0; }
+}

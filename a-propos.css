@@ -1,0 +1,50 @@
+/* Page À propos */
+.about-page {
+    max-width: 1280px;
+    margin: auto;
+    padding: 60px 40px 80px;
+}
+.about-intro { max-width: 760px; margin-bottom: 56px; }
+.about-intro h1 {
+    font-family: var(--font-title);
+    font-size: clamp(36px, 4vw, 56px);
+    font-weight: 500;
+    line-height: 1.15;
+}
+.about-dot { color: var(--purple); }
+.about-subtitle { color: var(--gray); font-size: 15px; margin: 12px 0 24px; }
+.about-lead { color: var(--gray); font-size: 17px; line-height: 1.7; margin-bottom: 16px; }
+.about-intro .cta { margin-top: 8px; }
+.about-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; }
+.about-section .section-header { margin-bottom: 24px; }
+.experience { border-top: 1px solid var(--border); padding: 20px 0; }
+.experience-label { color: var(--purple); font-size: 12px; font-weight: 600; }
+.experience h3 { font-family: var(--font-title); font-size: 23px; font-weight: 500; margin: 8px 0; }
+.experience > p:last-child { color: var(--gray); font-size: 15px; line-height: 1.65; }
+.skills-list { list-style: none; }
+.skills-list li { border-top: 1px solid var(--border); padding: 14px 0; color: var(--gray); font-size: 15px; line-height: 1.5; }
+.about-work { border-top: 1px solid var(--border); margin-top: 40px; padding-top: 24px; }
+.about-work p { font-family: var(--font-title); font-size: 23px; margin-bottom: 14px; }
+.about-links { display: flex; flex-wrap: wrap; gap: 24px; }
+.about-links a { font-size: 14px; color: var(--gray); }
+.about-links span, .about-links a:hover { color: var(--purple); }
+.about-page a:focus-visible { outline: 2px solid var(--purple); outline-offset: 4px; }
+
+/* Téléphone */
+@media (max-width: 600px) {
+    .about-page { padding: 24px 16px 30px; }
+    .about-intro { margin-bottom: 28px; }
+    .about-intro h1 { font-size: 24px; }
+    .about-subtitle { font-size: 13px; margin: 8px 0 14px; }
+    .about-lead { font-size: 14px; line-height: 1.55; margin-bottom: 12px; }
+    .about-grid { grid-template-columns: 1fr; gap: 24px; }
+    .about-section .section-header { margin-bottom: 12px; }
+    .experience { padding: 12px 0; }
+    .experience-label { font-size: 11px; }
+    .experience h3 { font-size: 18px; margin: 5px 0; }
+    .experience > p:last-child, .skills-list li { font-size: 14px; line-height: 1.5; }
+    .skills-list li { padding: 10px 0; }
+    .about-work { margin-top: 24px; padding-top: 16px; }
+    .about-work p { font-size: 18px; margin-bottom: 10px; }
+    .about-links a { font-size: 13px; }
+}
